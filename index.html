@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Home | Oliver de Armas</title>
+<meta name="description" content="Oliver de Armas is looking for engineering internships and shares selected engineering projects.">
+<title>Oliver de Armas | Engineering Portfolio</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="homepage">
 <header class="site-header"><div class="container">
 <a href="index.html" class="site-title">Oliver de Armas</a>
 <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
@@ -19,14 +20,86 @@
 </ul>
 </div></header>
 <main>
-<section><div class="container about">
-<img src="assets/images/home/profggile.jpg" alt="Photo of Oliver de Armas">
-<div>
-<h1>Hi, I'm Oliver</h1>
-<p>I'm a student athlete at Belen Jesuit who plays water polo and loves to build cool things. From robots to model rockets, one of my deepest passions is turning ideas into reality through engineering and technology.</p>
-<p>Right now I'm building an L1 certification rocket with custom avionics. <a href="finalproject.html">Follow the build</a>, browse my <a href="projects.html">projects</a>, or <a href="contact.html">get in touch</a>.</p>
-</div>
-</div></section>
+<section class="home-hero">
+  <div class="container home-container home-hero-layout">
+    <div class="home-hero-copy">
+      <p class="home-eyebrow">Engineering portfolio</p>
+      <h1>Oliver de Armas</h1>
+      <h2>Turning ideas into reality.</h2>
+      <p>I'm a student athlete at Belen Jesuit who plays water polo and loves to build cool things. I'm looking for engineering internships.</p>
+      <div class="home-actions">
+        <a class="button" href="projects.html">See my projects</a>
+        <a class="button home-button-secondary" href="assets/pdf/oda-resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+    <img class="home-headshot" src="assets/images/home/profggile.jpg" alt="Oliver de Armas">
+  </div>
+</section>
+
+<section class="home-section home-work" id="selected-work">
+  <div class="container home-container">
+    <div class="home-section-heading">
+      <p class="home-eyebrow">Selected work</p>
+      <h2>Projects</h2>
+    </div>
+    <div class="home-project-grid">
+      <article class="home-project-card">
+        <div class="home-project-placeholder" role="img" aria-label="Rocket project photo needed">
+          <span>Rocket photo needed</span>
+        </div>
+        <div class="home-project-copy">
+          <div class="home-project-title">
+            <h3>L1 Certification Rocket</h3>
+            <span class="home-status">In progress</span>
+          </div>
+          <p>A high-power rocket built for Level 1 certification, carrying avionics I designed.</p>
+          <a class="home-project-link" href="finalproject.html">Follow the build <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="home-project-card">
+        <img class="home-project-image" src="assets/images/lasercut/lasercut_image4.jpeg" alt="Side view of the laser-cut wooden chair">
+        <div class="home-project-copy">
+          <h3>Laser-Cut Chair</h3>
+          <p>A small chair for a teddy bear, designed and built from laser-cut wood.</p>
+          <a class="home-project-link" href="projects/lasercut.html">View the project <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="home-section home-about">
+  <div class="container home-container home-about-layout">
+    <p class="home-eyebrow">About</p>
+    <div>
+      <h2>About me</h2>
+      <p>I'm a student athlete at Belen Jesuit who plays water polo and loves to build cool things. Next year, I will be studying aerospace engineering at UF. One of my deepest passions is turning ideas into reality through engineering and technology.</p>
+    </div>
+  </div>
+</section>
+
+<section class="home-section home-contact">
+  <div class="container home-container">
+    <div class="home-section-heading">
+      <p class="home-eyebrow">Contact</p>
+      <h2>Get in touch</h2>
+    </div>
+    <div class="home-contact-links">
+      <a href="mailto:oliverdearmas@outlook.com">
+        <span>Email</span>
+        <strong>oliverdearmas@outlook.com</strong>
+      </a>
+      <a href="https://www.linkedin.com/in/oliver-de-armas/" target="_blank" rel="noopener">
+        <span>LinkedIn</span>
+        <strong>linkedin.com/in/oliver-de-armas</strong>
+      </a>
+      <a href="https://github.com/oliverdearmas" target="_blank" rel="noopener">
+        <span>GitHub</span>
+        <strong>github.com/oliverdearmas</strong>
+      </a>
+    </div>
+  </div>
+</section>
 </main>
 <footer class="site-footer"><div class="container"><p>&copy; 2026 Oliver de Armas. Built with HTML &amp; CSS.</p></div></footer>
 <script src="js/script.js"></script>

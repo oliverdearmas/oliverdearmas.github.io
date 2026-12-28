@@ -32,17 +32,22 @@ newestFirst.forEach((entry) => {
     }
   });
 
-  if (entry.image) {
+  const images = entry.images || (entry.image ? [{
+    src: entry.image,
+    alt: entry.caption || entry.title,
+  }] : []);
+
+  images.forEach((image) => {
     const figure = make("figure");
     figure.style.maxWidth = "480px";
     const img = make("img");
-    img.alt = entry.caption || entry.title;
-    img.onerror = () => img.replaceWith(make("div", "Missing photo: " + entry.image, "ph"));
-    img.src = entry.image;
+    img.alt = image.alt;
+    img.onerror = () => img.replaceWith(make("div", "Missing photo: " + image.src, "ph"));
+    img.src = image.src;
     figure.append(img);
-    if (entry.caption) figure.append(make("figcaption", entry.caption));
+    if (!entry.images && entry.caption) figure.append(make("figcaption", entry.caption));
     article.append(figure);
-  }
+  });
 
   function addLink(url, label) {
     const paragraph = make("p");

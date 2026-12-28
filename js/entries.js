@@ -19,10 +19,178 @@
 //   },
 //
 // Photos go in assets/images/notebook/. The name must match exactly,
-// including capitals and .jpg / .png. Leave image as "" for no photo.
+// including capitals and .jpg / .png / .webp. Leave image as "" for no photo.
 // In text: a blank line starts a new paragraph; lines starting "- " are bullets.
 
 const ENTRIES = [
+  {
+    date: "2026-08-16",
+    title: "WE WANT AN L1 ROCKET!",
+    text: `My club members and I met up over the phone and at local cafes to plan and design our L1 project. We did a lot of brainstorming, CAD, and OpenRocket, and we also consulted UF’s Swamp Launch team for design feedback.
+
+Next step: Formally write out the scope of our project and decide on materials and how far we want to take it at each step.`,
+    images: [
+      {
+        src: "assets/images/notebook/notebook_summer_meeting2.webp",
+        alt: "Club members together at a rocket project event",
+      },
+      {
+        src: "assets/images/notebook/notebook_summer_meeting.webp",
+        alt: "Rocket design work on a laptop during a project meeting",
+      },
+      {
+        src: "assets/images/notebook/notebook_planning_full.webp",
+        alt: "Early side-view sketch of the L1 rocket design",
+      },
+      {
+        src: "assets/images/notebook/notebook_planning_aft2.webp",
+        alt: "Notebook page outlining L1 rocket structure and features",
+      },
+      {
+        src: "assets/images/notebook/notebook_planning_aft.webp",
+        alt: "Notebook sketch of the rocket aft structure",
+      },
+      {
+        src: "assets/images/notebook/notebook_planning_recovery.webp",
+        alt: "Notebook sketch of the rocket recovery system",
+      },
+      {
+        src: "assets/images/notebook/notebook_openrocket.webp",
+        alt: "OpenRocket simulation of the L1 rocket",
+      },
+    ],
+  },
+  {
+    date: "2026-08-23",
+    title: "Begin to order parts",
+    text: `Created a budget and BOM. Then, ordered parts based on our CAD designs. This was very back and forth with Mr. Perez to decide on the appropriate amount we were able to spend on each component. We chose to use G10 fiberglass for the fins and ASA for the nosecone, as well as quantum tubing (QT) for the body tube.
+
+Problems or decisions: Decided on materials and specs.`,
+    images: [
+      {
+        src: "assets/images/notebook/notebook_qt_measurement.webp",
+        alt: "Measuring quantum tubing for the rocket",
+      },
+    ],
+    link: "", // path to the BOM PDF
+    linkText: "View the bill of materials (PDF)",
+  },
+  {
+    date: "2026-08-30",
+    title: "",
+    text: ``,
+    image: "",
+    caption: "",
+    draft: true, // hidden until you write it up
+  },
+  {
+    date: "2026-09-06",
+    title: "Reconsideration & Doubt",
+    text: `We were thinking about how maybe it would be better to do a plane and have the L1 be an aerospace club project. This caused us to do a ton of research on regenerative air braking planes, and we used Gemini notebook to organize everything. We settled on sticking with the L1 because it was more exciting and we believed it had more potential to be upgraded.`,
+    image: "",
+    caption: "",
+  },
+  {
+    date: "2026-09-13",
+    title: "Nosecone redesign & waiting for parts",
+    text: `We redesigned the nosecone after agreeing that we wanted to include more things in our avionics bay, rather than just a store-bought altimeter. We 3D printed the nose cone out of ASA and wanted to vapor smooth it.
+
+Problems or decisions: Waiting for the printer and changing the design of the nosecone.
+
+Next step: Vapor smooth.`,
+    images: [
+      {
+        src: "assets/images/notebook/notebook__nosecone_printing.webp",
+        alt: "A 3D printer making the rocket nosecone",
+      },
+      {
+        src: "assets/images/notebook/notebook_nosecone_sanded.webp",
+        alt: "The printed nosecone before vapor smoothing",
+      },
+    ],
+  },
+  {
+    date: "2026-09-20",
+    title: "Vapor Smoothing Fun",
+    text: `We created a vapor smoothing chamber out of a plastic storage bin (making sure that it wouldn’t melt if exposed to acetone), duct tape, magnets, cardboard, and twine. We asked the chemistry teacher for permission to use acetone and poured some on paper towels at the bottom of the chamber. First we did a benchy, which came out amazing, and we moved on to a nosecone that we had suspended.
+
+We used a bigger tub for this nosecone, and we noticed that the effect wasn’t as dramatic, so we found the smallest container that would still hold the nose cone and it was much better.
+
+Another drawback that we found in the original design was that the binder clips used to suspend the nosecone initially bit into the soft plastic when it was being melted and warped the nose cone. We used a heat gun and some patience to recover it, but we found that simply letting it sit on a ceramic bowl and leaving it for longer worked just as well. The final result was amazing.`,
+    images: [
+      {
+        src: "assets/images/notebook/notebook_vapor_smoothing_chamber.webp",
+        alt: "Nosecone suspended inside the vapor-smoothing chamber",
+      },
+      {
+        src: "assets/images/notebook/notebook_nosecone_smooth.webp",
+        alt: "The smoothed nosecone",
+      },
+    ],
+  },
+  {
+    date: "2026-09-27",
+    title: "Fixing the Wazer",
+    text: `We are lucky enough to have a water jet cutter in the STEAM center, and we found that it was perfect to cut the fins. It hadn’t been turned on for years, so we did about 2.5 hours of maintenance to get it running again. We completely drained it of the stagnant water, replaced the exit hose, updated the firmware, and replaced the old cutting mesh. The first 2 fins came out great, but we saw that there was a lot of wasted material.
+
+In the meantime, Jorge was finding the correct tolerance of the centering rings for his laser cutting project and gluing the correct rings to the motor holder.
+
+Next step: Optimize the cutting and finish the rest of the fins.`,
+    images: [
+      {
+        src: "assets/images/notebook/notebook_wazer_fix.webp",
+        alt: "Tools and parts used while getting the Wazer running again",
+      },
+      {
+        src: "assets/images/notebook/notebook_wazer_control_panel.webp",
+        alt: "The Wazer control panel",
+      },
+      {
+        src: "assets/images/notebook/notebook_centering_ring_tolerance.webp",
+        alt: "Laser-cut centering rings labeled with their measured diameters",
+      },
+      {
+        src: "assets/images/notebook/notebook_centering_rings_glued.webp",
+        alt: "Centering rings clamped while glued to the motor holder",
+      },
+      {
+        src: "assets/images/notebook/notebook_.webp",
+        alt: "A prototype rocket body and centering rings on a work table",
+      },
+    ],
+  },
+  {
+    date: "2026-10-04",
+    title: "Cut the fins",
+    text: `I cut the rest of the fins. I tried fitting 5 in the same area, but it ended up being too many and it caused the fiberglass to delaminate. So instead I cut out 2 more so that this sheet did not go to waste. We made sure everything fit together and cleaned everything off with isopropyl alcohol.
+
+Next step: Post-process the fins.`,
+    images: [
+      {
+        src: "assets/images/notebook/notebook_5_fins.webp",
+        alt: "Fiberglass fins cut from a sheet",
+      },
+      {
+        src: "assets/images/notebook/notebook_wazer_delamination.webp",
+        alt: "Fiberglass sheet showing delamination after cutting",
+      },
+      {
+        src: "assets/images/notebook/notebook_wazer_delamination2.webp",
+        alt: "Close view of the cutting bed and fiberglass sheet",
+      },
+    ],
+  },
+  {
+    date: "2026-10-11",
+    title: "Fix up the fins",
+    text: `This was a shorter week, so I spent the time getting the right materials to sand down the fins and get their masses.`,
+    images: [
+      {
+        src: "assets/images/notebook/notebook_fins_sanding.webp",
+        alt: "Sanding a fiberglass fin",
+      },
+    ],
+  },
   {
     date: "2026-10-18",
     title: "Finishing the aft assembly",
@@ -35,14 +203,38 @@ const ENTRIES = [
 Next: 3D-print a guide with the correct fillet radius, then epoxy the aft assembly to the body tube.
 
 Major milestones: cut the fins and epoxied the aft assembly.`,
-    image: "assets/images/notebook/week-10-18.jpg",
-    caption: "",
+    images: [
+      {
+        src: "assets/images/notebook/notebook_body_tube_cut.webp",
+        alt: "Cutting the rocket body tube with a rotary tool",
+      },
+      {
+        src: "assets/images/notebook/notebook_body_tube_cut2.webp",
+        alt: "A second view of the body-tube cutting setup",
+      },
+      {
+        src: "assets/images/notebook/notebook_epoxy_fins.webp",
+        alt: "Applying epoxy to the rocket aft assembly",
+      },
+      {
+        src: "assets/images/notebook/notebook_aft_assembly.webp",
+        alt: "Fiberglass fins fitted around the rocket motor tube",
+      },
+      {
+        src: "assets/images/notebook/notebook_aft.webp",
+        alt: "The rocket aft assembly with fins attached",
+      },
+      {
+        src: "assets/images/notebook/notebook_rocket_assembled.webp",
+        alt: "The assembled rocket",
+      },
+    ],
   },
   {
     date: "2026-10-25",
     title: "Learning rosary knot work",
     text: `This week of class was more relaxed, and we learned how to make rosaries. We received paracord, practiced barrel knots, and made them by hand either as gifts or for ourselves.`,
-    image: "assets/images/notebook/week-10-25.jpg",
+    image: "",
     caption: "",
   },
   {
@@ -51,8 +243,12 @@ Major milestones: cut the fins and epoxied the aft assembly.`,
     text: `We began planning for Phase 2 of our project, which will take place in the second semester. This phase is based on the same L1 rocket, but with active control surfaces.
 
 In addition, we planned out our avionics, sourced all of the necessary components, and began soldering pins onto boards while creating a wiring schematic.`,
-    image: "assets/images/notebook/week-11-01.jpg",
-    caption: "",
+    images: [
+      {
+        src: "assets/images/notebook/notebook_battery_stack.webp",
+        alt: "Battery and charging lead for the avionics",
+      },
+    ],
   },
   {
     date: "2026-11-08",
@@ -62,8 +258,16 @@ In addition, we planned out our avionics, sourced all of the necessary component
 Problems or decisions: The main problem was that we hadn’t yet tested it on a battery, nor had we tested the SD card logging.
 
 Next step: Make the perf board prototype.`,
-    image: "",
-    caption: "Us moving the thing around",
+    images: [
+      {
+        src: "assets/images/notebook/notebook_avionics_breadboard.webp",
+        alt: "Rocket avionics components connected on a breadboard",
+      },
+      {
+        src: "assets/images/notebook/notebook_avionics_breadboard2.webp",
+        alt: "Breadboarded avionics connected to a laptop for testing",
+      },
+    ],
     video: "", // paste the YouTube link between the quotes
   },
   {
@@ -74,7 +278,7 @@ Next step: Make the perf board prototype.`,
 Problems or decisions: This step took a lot of precise measurements and we had to eyeball the spacing on some pins because the breakout boards were a little off center. This was the first time we did something like this, which is why it took an entire week.
 
 Next step: Finally make the perf board prototype.`,
-    image: "assets/images/notebook/kicad-layouts.png",
+    image: "",
     caption: "",
   },
   {
@@ -90,8 +294,12 @@ Next step: Finally make the perf board prototype.`,
     text: `We began soldering the components to the perf board. We started with hot gluing the limit switch to the side of the board and adding the battery and battery charging module on the first day. Then, while soldering the Pico to the perf board, I accidentally had the iron too hot and it melted the plastic piece of the pins. So I spent roughly 20 minutes just reforming it only to find out that the Pico was fried and wouldn’t turn on. We do not know if this was caused by the soldering mistake or if it came malfunctioning.
 
 Next step: Continue soldering.`,
-    image: "assets/images/notebook/soldering1.jpg",
-    caption: "",
+    images: [
+      {
+        src: "assets/images/notebook/notebook_fried_pico.webp",
+        alt: "The Pico board after it stopped working during soldering",
+      },
+    ],
   },
   {
     date: "2026-12-06",
@@ -99,7 +307,7 @@ Next step: Continue soldering.`,
     text: `Outside of class, I soldered the rest of the pins to the board and now I am wiring everything together. This was a slow and tedious process. Later on in the week we wrote our midyear engineering report.
 
 Problems or decisions: We decided to keep on going with the same project.`,
-    image: "assets/images/notebook/soldering2.jpg",
+    image: "",
     caption: "",
     link: "", // e.g. "assets/pdf/midyear-report.pdf"
     linkText: "Read the midyear report",
