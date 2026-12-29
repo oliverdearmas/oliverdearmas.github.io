@@ -4,7 +4,7 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2}
+h1,h2,h3{font-family:inherit;line-height:1.2}
 img{max-width:100%;display:block}
 a{color:var(--blue)}
 a:hover{color:var(--orange)}
@@ -51,6 +51,8 @@ a.card:hover{border-color:var(--blue);color:var(--ink)}
 .card h3{margin-bottom:6px;font-size:1.15rem}
 .card p{color:var(--muted)}
 .card .go{display:inline-block;margin-top:12px;color:var(--blue);font-weight:700}
+.card-action{display:inline-block;margin-top:12px;color:var(--blue);font-weight:700}
+.card-link:hover .card-action{color:var(--orange)}
 
 /* Status pills: change the class on a page to todo, wip, or done */
 .pill{display:inline-block;font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:99px;border:1px solid currentColor}
@@ -207,3 +209,20 @@ summary{cursor:pointer;font-weight:700}
   .homepage .home-about-layout{grid-template-columns:1fr;gap:4px}
   .homepage .home-about-layout>.home-eyebrow{margin-top:0}
 }
+
+/* Laser-cut chair project */
+.project-detail{max-width:900px;min-width:0}
+.project-detail>h1{font-size:clamp(1.8rem,4vw,2.4rem);margin-bottom:8px}
+.tags{display:inline-block;padding:3px 12px;border:1px solid var(--line);border-radius:99px;background:var(--white);color:var(--muted);font-size:.9rem}
+.project-summary{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:8px;padding:20px 22px;margin:20px 0}
+.project-summary h2{font-size:1.35rem;margin-bottom:8px}
+.project-summary p{max-width:70ch}
+.doc-stages{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin:22px 0;min-width:0}
+.doc-stage{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:20px;min-width:0}
+.stage-copy{max-width:65ch}
+.stage-copy h2{font-size:1.3rem;margin:6px 0 8px}
+.stage-number{display:inline-block;color:var(--blue);font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.doc-stage img{width:100%;height:280px;object-fit:contain;background:var(--paper);border:1px solid var(--line);border-radius:6px}
+.back-link{display:inline-block;margin:4px 0 16px;font-weight:700;text-decoration:none}
+.back-link:hover{text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px}
+@media(max-width:700px){.doc-stage{grid-template-columns:minmax(0,1fr);padding:16px}.doc-stage img{height:auto;aspect-ratio:4/3}}
