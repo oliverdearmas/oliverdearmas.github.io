@@ -42,6 +42,12 @@ newestFirst.forEach((entry) => {
     figure.style.maxWidth = "480px";
     const img = make("img");
     img.alt = image.alt;
+    if (image.width && image.height) {
+      img.width = image.width;
+      img.height = image.height;
+    }
+    img.loading = "lazy";
+    img.decoding = "async";
     img.onerror = () => img.replaceWith(make("div", "Missing photo: " + image.src, "ph"));
     img.src = image.src;
     figure.append(img);

@@ -137,6 +137,7 @@ summary{cursor:pointer;font-weight:700}
 /* ---------- Resume ---------- */
 .resume-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px}
 .resume-head h2{font-size:1.8rem}
+.resume-head .button{background:var(--blue);color:var(--white)}
 .resume{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:28px 30px}
 .resume-top{padding-bottom:16px;margin-bottom:8px;border-bottom:2px solid var(--blue)}
 .resume-top h3{font-size:1.6rem}
