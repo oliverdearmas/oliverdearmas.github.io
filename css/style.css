@@ -176,6 +176,7 @@ summary{cursor:pointer;font-weight:700}
 .homepage .home-project-card{overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:8px}
 .homepage .home-project-image,.homepage .home-project-placeholder{width:100%;aspect-ratio:16/9;object-fit:cover}
 .homepage .home-project-image{border:0;border-radius:0}
+.homepage .home-project-image-contain{object-fit:contain;background:var(--white)}
 .homepage .home-project-placeholder{display:grid;place-items:center;background:linear-gradient(140deg,#00176f,var(--blue));color:#fff;font-size:1rem;font-weight:700;letter-spacing:.02em}
 .homepage .home-project-placeholder span{padding:8px 14px;border:1px solid rgba(255,255,255,.65);border-radius:4px}
 .homepage .home-project-copy{padding:22px 24px 24px}
