@@ -1,5 +1,4 @@
-// Builds the notebook on the home page from the list in entries.js.
-// You shouldn't need to edit this file.
+// Render dated entries, text, links, and images into #entries.
 
 const list = document.querySelector("#entries");
 
@@ -15,7 +14,7 @@ const newestFirst = ENTRIES.filter((entry) => !entry.draft).sort((a, b) => b.dat
 newestFirst.forEach((entry) => {
   const article = make("article", "", "notebook-entry");
 
-  // Noon keeps the date from slipping a day in US time zones
+  // Use noon so time-zone offsets do not change the displayed date.
   const day = new Date(entry.date + "T12:00:00");
   const time = make("time", "Week of " + day.toLocaleDateString("en-US", { dateStyle: "long" }));
   time.dateTime = entry.date;
@@ -42,10 +41,6 @@ newestFirst.forEach((entry) => {
     figure.style.maxWidth = "480px";
     const img = make("img");
     img.alt = image.alt;
-    if (image.width && image.height) {
-      img.width = image.width;
-      img.height = image.height;
-    }
     img.loading = "lazy";
     img.decoding = "async";
     img.onerror = () => img.replaceWith(make("div", "Missing photo: " + image.src, "ph"));

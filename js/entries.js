@@ -1,26 +1,4 @@
-// YOUR WEEKLY ENTRIES. This is the only file you edit each week.
-//
-// BLANK ENTRY: copy the block below (without the //), paste it under
-// the line "const ENTRIES = [" and fill it in.
-//
-//   {
-//     date: "2027-01-03",   // first day of that week, YYYY-MM-DD
-//     title: "",
-//     text: `What I did.
-//
-// Problems or decisions:
-//
-// Next step: `,
-//     image: "",            // "assets/images/notebook/your-photo.jpg"
-//     caption: "",
-//     video: "",            // YouTube link
-//     link: "",             // any file or page
-//     linkText: "",
-//   },
-//
-// Photos go in assets/images/notebook/. The name must match exactly,
-// including capitals and .jpg / .png / .webp. Leave image as "" for no photo.
-// In text: a blank line starts a new paragraph; lines starting "- " are bullets.
+// Dated source records rendered by js/notebook.js.
 
 const ENTRIES = [
   {
@@ -32,44 +10,30 @@ Next step: Formally write out the scope of our project and decide on materials a
     images: [
       {
         src: "assets/images/optimized/notebook/notebook_summer_meeting2.webp",
-        width: 960,
-        height: 720,
         alt: "Club members together at a rocket project event",
       },
       {
         src: "assets/images/optimized/notebook/notebook_summer_meeting.webp",
-        width: 960,
-        height: 1280,
         alt: "Rocket design work on a laptop during a project meeting",
       },
       {
         src: "assets/images/optimized/notebook/notebook_planning_full.webp",
-        width: 768,
-        height: 1024,
         alt: "Early side-view sketch of the L1 rocket design",
       },
       {
         src: "assets/images/optimized/notebook/notebook_planning_aft2.webp",
-        width: 768,
-        height: 1024,
         alt: "Notebook page outlining L1 rocket structure and features",
       },
       {
         src: "assets/images/optimized/notebook/notebook_planning_aft.webp",
-        width: 960,
-        height: 1280,
         alt: "Notebook sketch of the rocket aft structure",
       },
       {
         src: "assets/images/optimized/notebook/notebook_planning_recovery.webp",
-        width: 768,
-        height: 1024,
         alt: "Notebook sketch of the rocket recovery system",
       },
       {
         src: "assets/images/optimized/notebook/notebook_openrocket.webp",
-        width: 960,
-        height: 515,
         alt: "OpenRocket simulation of the L1 rocket",
       },
     ],
@@ -83,12 +47,10 @@ Problems or decisions: Decided on materials and specs.`,
     images: [
       {
         src: "assets/images/optimized/notebook/notebook_qt_measurement.webp",
-        width: 960,
-        height: 1280,
         alt: "Measuring quantum tubing for the rocket",
       },
     ],
-    link: "", // path to the BOM PDF
+    link: "", // Optional document link for this entry.
     linkText: "View the bill of materials (PDF)",
   },
   {
@@ -97,7 +59,7 @@ Problems or decisions: Decided on materials and specs.`,
     text: ``,
     image: "",
     caption: "",
-    draft: true, // hidden until you write it up
+    draft: true, // notebook.js omits entries marked as drafts.
   },
   {
     date: "2026-09-06",
@@ -117,14 +79,10 @@ Next step: Vapor smooth.`,
     images: [
       {
         src: "assets/images/optimized/notebook/notebook__nosecone_printing.webp",
-        width: 960,
-        height: 1280,
         alt: "A 3D printer making the rocket nosecone",
       },
       {
         src: "assets/images/optimized/notebook/notebook_nosecone_sanded.webp",
-        width: 960,
-        height: 720,
         alt: "The printed nosecone before vapor smoothing",
       },
     ],
@@ -140,14 +98,10 @@ Another drawback that we found in the original design was that the binder clips 
     images: [
       {
         src: "assets/images/optimized/notebook/notebook_vapor_smoothing_chamber.webp",
-        width: 960,
-        height: 1280,
         alt: "Nosecone suspended inside the vapor-smoothing chamber",
       },
       {
         src: "assets/images/optimized/notebook/notebook_nosecone_smooth.webp",
-        width: 960,
-        height: 1280,
         alt: "The smoothed nosecone",
       },
     ],
@@ -163,32 +117,22 @@ Next step: Optimize the cutting and finish the rest of the fins.`,
     images: [
       {
         src: "assets/images/optimized/notebook/notebook_wazer_fix.webp",
-        width: 960,
-        height: 1280,
         alt: "Tools and parts used while getting the Wazer running again",
       },
       {
         src: "assets/images/optimized/notebook/notebook_wazer_control_panel.webp",
-        width: 960,
-        height: 1280,
         alt: "The Wazer control panel",
       },
       {
         src: "assets/images/optimized/notebook/notebook_centering_ring_tolerance.webp",
-        width: 960,
-        height: 720,
         alt: "Laser-cut centering rings labeled with their measured diameters",
       },
       {
         src: "assets/images/optimized/notebook/notebook_centering_rings_glued.webp",
-        width: 960,
-        height: 1280,
         alt: "Centering rings clamped while glued to the motor holder",
       },
       {
         src: "assets/images/optimized/notebook/notebook_.webp",
-        width: 960,
-        height: 720,
         alt: "A prototype rocket body and centering rings on a work table",
       },
     ],
@@ -202,20 +146,14 @@ Next step: Post-process the fins.`,
     images: [
       {
         src: "assets/images/optimized/notebook/notebook_5_fins.webp",
-        width: 960,
-        height: 1280,
         alt: "Fiberglass fins cut from a sheet",
       },
       {
         src: "assets/images/optimized/notebook/notebook_wazer_delamination.webp",
-        width: 960,
-        height: 720,
         alt: "Fiberglass sheet showing delamination after cutting",
       },
       {
         src: "assets/images/optimized/notebook/notebook_wazer_delamination2.webp",
-        width: 960,
-        height: 1280,
         alt: "Close view of the cutting bed and fiberglass sheet",
       },
     ],
@@ -227,8 +165,6 @@ Next step: Post-process the fins.`,
     images: [
       {
         src: "assets/images/optimized/notebook/notebook_fins_sanding.webp",
-        width: 960,
-        height: 720,
         alt: "Sanding a fiberglass fin",
       },
     ],
@@ -248,38 +184,26 @@ Major milestones: cut the fins and epoxied the aft assembly.`,
     images: [
       {
         src: "assets/images/optimized/notebook/notebook_body_tube_cut.webp",
-        width: 960,
-        height: 720,
         alt: "Cutting the rocket body tube with a rotary tool",
       },
       {
         src: "assets/images/optimized/notebook/notebook_body_tube_cut2.webp",
-        width: 960,
-        height: 720,
         alt: "A second view of the body-tube cutting setup",
       },
       {
         src: "assets/images/optimized/notebook/notebook_epoxy_fins.webp",
-        width: 960,
-        height: 720,
         alt: "Applying epoxy to the rocket aft assembly",
       },
       {
         src: "assets/images/optimized/notebook/notebook_aft_assembly.webp",
-        width: 960,
-        height: 720,
         alt: "Fiberglass fins fitted around the rocket motor tube",
       },
       {
         src: "assets/images/optimized/notebook/notebook_aft.webp",
-        width: 960,
-        height: 1280,
         alt: "The rocket aft assembly with fins attached",
       },
       {
         src: "assets/images/optimized/notebook/notebook_rocket_assembled.webp",
-        width: 960,
-        height: 1280,
         alt: "The assembled rocket",
       },
     ],
@@ -300,8 +224,6 @@ In addition, we planned out our avionics, sourced all of the necessary component
     images: [
       {
         src: "assets/images/optimized/notebook/notebook_battery_stack.webp",
-        width: 960,
-        height: 1280,
         alt: "Battery and charging lead for the avionics",
       },
     ],
@@ -317,18 +239,14 @@ Next step: Make the perf board prototype.`,
     images: [
       {
         src: "assets/images/optimized/notebook/notebook_avionics_breadboard.webp",
-        width: 960,
-        height: 1280,
         alt: "Rocket avionics components connected on a breadboard",
       },
       {
         src: "assets/images/optimized/notebook/notebook_avionics_breadboard2.webp",
-        width: 960,
-        height: 1280,
         alt: "Breadboarded avionics connected to a laptop for testing",
       },
     ],
-    video: "", // paste the YouTube link between the quotes
+    video: "", // Optional video URL.
   },
   {
     date: "2026-11-15",
@@ -357,8 +275,6 @@ Next step: Continue soldering.`,
     images: [
       {
         src: "assets/images/optimized/notebook/notebook_fried_pico.webp",
-        width: 960,
-        height: 1280,
         alt: "The Pico board after it stopped working during soldering",
       },
     ],
@@ -371,7 +287,7 @@ Next step: Continue soldering.`,
 Problems or decisions: We decided to keep on going with the same project.`,
     image: "",
     caption: "",
-    link: "", // e.g. "assets/pdf/midyear-report.pdf"
+    link: "", // Optional document URL.
     linkText: "Read the midyear report",
   },
   {
@@ -394,6 +310,6 @@ Problems or decisions: We decided to keep on going with the same project.`,
     text: ``,
     image: "",
     caption: "",
-    draft: true, // hidden. Delete this line once the week is done and written up
+    draft: true, // notebook.js omits entries marked as drafts.
   },
 ];

@@ -1,6 +1,4 @@
-// script.js — one small job: open/close the mobile nav menu.
-// Everything else on this site is plain HTML/CSS on purpose,
-// so there isn't much JavaScript here yet. Feel free to add more!
+// Keep mobile navigation visibility and its accessible state in sync.
 
 const menuToggle = document.querySelector(".menu-toggle");
 const navMenu = document.querySelector(".nav-menu");
